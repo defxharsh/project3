@@ -1,0 +1,76 @@
+tr[class="read"] {
+  background-image: linear-gradient(to right, #FF7F32, #FF9E3D);
+}
+
+
+tr[class="to-read"] {
+  background-image: linear-gradient(to right, #73A9FF, #5A8DFF);
+}
+
+
+tr[class="in-progress"] {
+  background-image: linear-gradient(to right, #3CB371, #46C980);
+}
+
+
+span{
+  display:inline-block;
+}
+
+tr[class="to-read"] span[class="status"]{
+  background-image:linear-gradient(to right, #ff7c7c, #ff7777);
+  border:2px solid red;
+  border-radius:30px;
+  line-height:20px;
+  
+} 
+
+tr[class="read"] span[class="status"]{
+background-image: linear-gradient(to right, #c8f7c5, #a0f0a0);
+  border:2px solid lightgreen;
+  border-radius:30px;
+  line-height:20px;
+  
+} 
+
+tr[class="in-progress"] span[class="status"]{
+  background-image: linear-gradient(to right, #ffe57f, #ffd54f);
+  border: 2px solid #f9a825;
+  border-radius:30px;
+  line-height:25px;
+  
+} 
+
+span[class="status"], span[class^="rate"]{
+  height:25px ;
+  width: 97px ;
+  padding:4px 10px ;
+  margin:2px;
+  text-align:center;
+}
+
+span[class^="rate"]> span{
+  border: 2px solid orange;
+  border-radius:50%;
+  margin:2px;
+  height:25px;
+  width :25px;
+  background-color:white;
+}
+/* 46 & 47: Target the first child of 'one' */
+span[class*="one"] span:nth-of-type(1) {
+  background-image: linear-gradient(to right, gold, yellow);
+}
+
+/* 48 & 49: Target the first and second child of 'two' separately */
+span[class*="two"] span:nth-of-type(1), 
+span[class*="two"] span:nth-of-type(2) {
+  background-image: linear-gradient(to right, gold, yellow);
+}
+
+/* 50 & 51: Target all three children of 'three' separately */
+span[class*="three"] span:nth-of-type(1), 
+span[class*="three"] span:nth-of-type(2), 
+span[class*="three"] span:nth-of-type(3) {
+  background-image: linear-gradient(to right, gold, yellow);
+}
