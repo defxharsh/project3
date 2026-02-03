@@ -57,20 +57,16 @@ span[class^="rate"]> span{
   width :25px;
   background-color:white;
 }
-/* 46 & 47: Target the first child of 'one' */
-span[class*="one"] span:nth-of-type(1) {
+
+span[class~='one'] span:nth-child(1) {
   background-image: linear-gradient(to right, gold, yellow);
 }
 
-/* 48 & 49: Target the first and second child of 'two' separately */
-span[class*="two"] span:nth-of-type(1), 
-span[class*="two"] span:nth-of-type(2) {
+span[class~='two'] span:nth-child(1), 
+span[class~='two'] span:nth-child(2) {
   background-image: linear-gradient(to right, gold, yellow);
 }
 
-/* 50 & 51: Target all three children of 'three' separately */
-span[class*="three"] span:nth-of-type(1), 
-span[class*="three"] span:nth-of-type(2), 
-span[class*="three"] span:nth-of-type(3) {
+span[class~="three"] span{
   background-image: linear-gradient(to right, gold, yellow);
 }
